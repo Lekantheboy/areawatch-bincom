@@ -1,0 +1,13 @@
+name = "areawatch-bincom"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "areawatch-bincom"
+database_id = "49c55bf1-0ceb-4241-bc38-16e119f9b860"
+
+[[kv_namespaces]]
+binding = "PHOTOS"
+id = "fb92875bd32044ff92fdfb146f3535a1"
