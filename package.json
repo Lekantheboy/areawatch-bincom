@@ -1,1 +1,1 @@
-{"name":"areawatch","version":"1.0.0","private":true,"scripts":{"build:android":"cordova platform add android@14.0.1 && cordova build android --debug"},"devDependencies":{"cordova":"13.0.0","wrangler":"^4.177.0"}}
+{"name":"areawatch","version":"1.0.0","private":true,"scripts":{"build:android":"cordova platform add android@14.0.1 && cordova plugin add cordova-plugin-geolocation@5.0.0 && cordova build android --debug"},"devDependencies":{"cordova":"13.0.0","wrangler":"4.177.0"}}

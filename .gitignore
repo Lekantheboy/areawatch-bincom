@@ -4,4 +4,5 @@ plugins/
 *.apk
 build-proof/
 build-current/
+dist/
 .wrangler/
